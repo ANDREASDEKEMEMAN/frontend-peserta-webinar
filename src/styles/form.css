@@ -1,0 +1,25 @@
+.container {
+  width: 40%;
+  margin: auto;
+  margin-top: 40px;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input, select {
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.btn-save {
+  padding: 10px;
+  background: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
